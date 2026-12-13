@@ -1,0 +1,53 @@
+Logo SVG sudah disediakan. Untuk mengganti, taruh PNG dengan nama yang sama (PNG diutamakan).
+SQL dan REST API memakai ikon umum; SauceDemo memakai logo Sauce Labs; Restful Booker ikon API.
+
+Taruh logo di folder ini (png transparan atau svg), dengan nama persis:
+
+go.png                  Go (Golang)
+python.png              Python
+javascript.png          JavaScript
+typescript.png          TypeScript
+sql.png                 SQL
+html5.png               HTML5
+css3.png                CSS3
+vscode.png              Visual Studio Code
+google-antigravity.png  Google Antigravity
+powershell.png          Windows PowerShell
+ubuntu.png              Ubuntu Linux
+git.png                 Git
+github.png              GitHub
+npm.png                 npm
+nodejs.png              Node.js
+discordjs.png           Discord.js
+threejs.png             Three.js
+postgresql.png          PostgreSQL
+neon.png                Neon
+railway.png             Railway
+rest-api.png            REST API
+cloudflare-pages.png    Cloudflare Pages
+postman.png             Postman
+jira.png                Jira
+selenium.png            Selenium
+playwright.png          Playwright
+testrail.png            TestRail
+chrome-devtools.png     Chrome DevTools
+google-sheets.png       Google Sheets
+microsoft-excel.png     Microsoft Excel
+saucedemo.png           SauceDemo
+restful-booker.png      Restful Booker
+blender.png             Blender
+roblox-studio.png       Roblox Studio
+microsoft-word.png      Microsoft Word
+openai-api.png          OpenAI API
+fastapi.png             FastAPI
+react.png               React
+nextjs.png              Next.js
+langgraph.png           LangGraph
+n8n.png                 n8n
+make.png                Make
+zapier.png              Zapier
+scikit-learn.png        scikit-learn
+mlflow.png              MLflow
+docker.png              Docker
+kubernetes.png          Kubernetes
+aws.png                 AWS

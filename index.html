@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Portfolio — Adrian Diva Syaputra</title>
+
+  <script>
+    try {
+      const root = document.documentElement;
+      root.dataset.theme = localStorage.getItem('theme') || 'dark';
+
+      if (sessionStorage.getItem('seen')) {
+        root.className = 'seen';
+      }
+    } catch {}
+  </script>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <noscript>
+    <style>
+      #intro {
+        display: none;
+      }
+
+      .rv,
+      .stop {
+        opacity: 1;
+        transform: none;
+      }
+    </style>
+  </noscript>
+</head>
+
+<body id="top" class="scroll-index">
+  <div id="intro" role="status" aria-label="Loading">
+    <svg viewBox="0 0 620 120" aria-hidden="true">
+      <defs>
+        <clipPath id="fill">
+          <polygon id="edge" points="0,0"/>
+        </clipPath>
+
+        <clipPath id="b0">
+          <rect x="-40" y="0" width="700" height="0"/>
+        </clipPath>
+
+        <clipPath id="b1">
+          <rect x="-40" y="0" width="700" height="0"/>
+        </clipPath>
+
+        <clipPath id="b2">
+          <rect x="-40" y="0" width="700" height="0"/>
+        </clipPath>
+
+        <g id="word">
+          <text
+            class="lt o"
+            x="10"
+            y="90"
+            textLength="600"
+            lengthAdjust="spacingAndGlyphs"
+          >LOADING</text>
+
+          <g clip-path="url(#fill)">
+            <text
+              class="lt f"
+              x="10"
+              y="90"
+              textLength="600"
+              lengthAdjust="spacingAndGlyphs"
+            >LOADING</text>
+          </g>
+        </g>
+      </defs>
+
+      <use href="#word"/>
+
+      <g class="slice" clip-path="url(#b0)">
+        <rect x="-40" y="0" width="700" height="120" fill="#000"/>
+        <use href="#word"/>
+      </g>
+
+      <g class="slice" clip-path="url(#b1)">
+        <rect x="-40" y="0" width="700" height="120" fill="#000"/>
+        <use href="#word"/>
+      </g>
+
+      <g class="slice" clip-path="url(#b2)">
+        <rect x="-40" y="0" width="700" height="120" fill="#000"/>
+        <use href="#word"/>
+      </g>
+
+      <rect x="0" y="55" width="620" height="1.2" fill="#000"/>
+    </svg>
+  </div>
+
+  <div id="bar"></div>
+  <div id="glow"></div>
+
+  <header>
+    <a href="#home" class="brand">
+      Adrian Diva Syaputra<span style="color:#82936e">.</span>
+    </a>
+
+    <nav class="nav" id="nav">
+      <a href="#home" aria-current="page">Home</a>
+      <a href="#work">My work</a>
+      <a href="#tools">Tools</a>
+      <a href="#story">My story</a>
+      <a href="#certificates">Certificates</a>
+      <a href="#contact">Contact ↗</a>
+    </nav>
+
+    <div class="tools">
+      <span id="clock"></span>
+
+      <button
+        class="pill"
+        id="theme"
+        aria-label="Toggle light and dark theme"
+      >◐</button><button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div>
+        <span class="eyebrow">
+          <i class="dot"></i>Informatics student · Indonesia
+        </span>
+
+        <h1>
+          <span class="w">Hi,</span>
+          <span class="w" style="animation-delay:.08s">I’m</span>
+          <span class="w" style="animation-delay:.16s">Adrian.</span>
+          <br>
+          <span class="w" style="animation-delay:.3s">
+            <em>I am a</em>
+          </span>
+        </h1>
+
+        <div
+          class="flap"
+          id="flap"
+          role="img"
+          aria-label="Software Engineering, Web Developer, AI Engineering and Automation Engineering"
+        ></div>
+
+        <p>
+          Curiosity into code. Ideas into interactive experiences.
+          <br>
+          Explore the things I’m building, one door at a time.
+        </p>
+
+        <div class="actions" style="margin-bottom:45px">
+          <a class="pill solid mag" href="#work">
+            See my work ↗
+          </a>
+
+          <button class="pill mag" id="abilityOpen">
+            My ability card ⤢
+          </button>
+        </div>
+      </div>
+
+      <button
+        class="portrait mini-off"
+        id="portraitOpen"
+        aria-label="Open Adrian's ability card"
+      >
+        <div>
+          <img
+            src="assets/img/adrian.png"
+            alt="Portrait of Adrian Diva Syaputra"
+          >
+        </div>
+
+        <span class="tag">Tap me ✦</span>
+      </button>
+
+      <div class="bottomline">
+        <span>
+          <i class="dot"></i>Open to internship & part-time opportunities
+        </span>
+
+        <a href="#work">Explore my work →</a>
+      </div>
+    </section>
+
+    <!-- Konten tetap berasal dari file halaman masing-masing. -->
+    <div
+      data-page="work.html"
+      data-section="work"
+      role="region"
+      aria-label="My work"
+      aria-busy="true"
+    >
+      <p class="section-status">
+        Loading my work…
+        <a href="work.html">Open page ↗</a>
+      </p>
+    </div>
+
+    <div
+      data-page="tools.html"
+      data-section="tools"
+      role="region"
+      aria-label="Tools"
+      aria-busy="true"
+    >
+      <p class="section-status">
+        Loading tools…
+        <a href="tools.html">Open page ↗</a>
+      </p>
+    </div>
+
+    <div
+      data-page="story.html"
+      data-section="story"
+      role="region"
+      aria-label="My story"
+      aria-busy="true"
+    >
+      <p class="section-status">
+        Loading my story…
+        <a href="story.html">Open page ↗</a>
+      </p>
+    </div>
+
+    <div
+      data-page="certificates.html"
+      data-section="certificates"
+      role="region"
+      aria-label="Certificates"
+      aria-busy="true"
+    >
+      <p class="section-status">
+        Loading certificates…
+        <a href="certificates.html">Open page ↗</a>
+      </p>
+    </div>
+
+    <div
+      data-page="contact.html"
+      data-section="contact"
+      role="region"
+      aria-label="Contact"
+      aria-busy="true"
+    >
+      <p class="section-status">
+        Loading contact…
+        <a href="contact.html">Open page ↗</a>
+      </p>
+    </div>
+
+    <noscript>
+      <p class="section-status">
+        Open the individual pages:
+        <a href="work.html">My work</a> ·
+        <a href="tools.html">Tools</a> ·
+        <a href="story.html">My story</a> ·
+        <a href="certificates.html">Certificates</a> ·
+        <a href="contact.html">Contact</a>.
+      </p>
+    </noscript>
+  </main>
+
+  <footer>
+    <span>
+      © <span id="year">2026</span> Adrian Diva Syaputra
+    </span>
+
+    <a href="#top">Back to top ↑</a>
+  </footer>
+
+  <dialog id="modal" aria-labelledby="modalTitle">
+    <div class="modalhead">
+      <span class="eyebrow">Adrian / Portfolio</span>
+      <button class="close" aria-label="Close dialog">×</button>
+    </div>
+
+    <div class="modalbody" id="content"></div>
+  </dialog>
+
+  <script src="assets/js/intro.js"></script>
+<script src="assets/js/menu.js"></script>
+  <script src="assets/js/modal.js"></script>
+  <script src="assets/js/home.js"></script>
+  <script src="assets/js/index.js"></script>
+</body>
+</html>
